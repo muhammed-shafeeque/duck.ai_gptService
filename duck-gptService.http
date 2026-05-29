@@ -1,0 +1,6 @@
+@duck_gptService_HostAddress = http://localhost:5014
+
+GET {{duck_gptService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

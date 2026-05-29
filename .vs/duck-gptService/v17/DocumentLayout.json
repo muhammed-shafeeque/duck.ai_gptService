@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|c:\\shafeeque\\ai projects\\duck.gpt\\duck-gptservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|c:\\shafeeque\\ai projects\\duck.gpt\\duck-gptservice\\service\\ollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|solutionrelative:service\\ollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|c:\\shafeeque\\ai projects\\duck.gpt\\duck-gptservice\\controllers\\ollamacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|solutionrelative:controllers\\ollamacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|c:\\shafeeque\\ai projects\\duck.gpt\\duck-gptservice\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|c:\\shafeeque\\ai projects\\duck.gpt\\duck-gptservice\\service\\interface\\iollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|solutionrelative:service\\interface\\iollamaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|c:\\shafeeque\\ai projects\\duck.gpt\\duck-gptservice\\modal\\responce\\ollamaresponseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|solutionrelative:modal\\responce\\ollamaresponseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|c:\\shafeeque\\ai projects\\duck.gpt\\duck-gptservice\\modal\\request\\ollamarequestentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|solutionrelative:modal\\request\\ollamarequestentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|c:\\shafeeque\\ai projects\\duck.gpt\\duck-gptservice\\duck-gptservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|solutionrelative:duck-gptservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|c:\\shafeeque\\ai projects\\duck.gpt\\duck-gptservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F92DD355-C6BD-442B-904D-9260498470B8}|duck-gptService.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T16:57:31.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OllamaService.cs",
+              "DocumentMoniker": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Service\\OllamaService.cs",
+              "RelativeDocumentMoniker": "Service\\OllamaService.cs",
+              "ToolTip": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Service\\OllamaService.cs",
+              "RelativeToolTip": "Service\\OllamaService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T16:14:05.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IollamaService.cs",
+              "DocumentMoniker": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Service\\Interface\\IollamaService.cs",
+              "RelativeDocumentMoniker": "Service\\Interface\\IollamaService.cs",
+              "ToolTip": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Service\\Interface\\IollamaService.cs",
+              "RelativeToolTip": "Service\\Interface\\IollamaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T16:12:55.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ollamaResponseEntity.cs",
+              "DocumentMoniker": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Modal\\Responce\\ollamaResponseEntity.cs",
+              "RelativeDocumentMoniker": "Modal\\Responce\\ollamaResponseEntity.cs",
+              "ToolTip": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Modal\\Responce\\ollamaResponseEntity.cs",
+              "RelativeToolTip": "Modal\\Responce\\ollamaResponseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T16:11:56.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ollamaRequestEntity.cs",
+              "DocumentMoniker": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Modal\\Request\\ollamaRequestEntity.cs",
+              "RelativeDocumentMoniker": "Modal\\Request\\ollamaRequestEntity.cs",
+              "ToolTip": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Modal\\Request\\ollamaRequestEntity.cs",
+              "RelativeToolTip": "Modal\\Request\\ollamaRequestEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T16:10:19.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ollamaController.cs",
+              "DocumentMoniker": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Controllers\\ollamaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ollamaController.cs",
+              "ToolTip": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Controllers\\ollamaController.cs",
+              "RelativeToolTip": "Controllers\\ollamaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T16:09:24.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "duck-gptService.csproj",
+              "DocumentMoniker": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\duck-gptService.csproj",
+              "RelativeDocumentMoniker": "duck-gptService.csproj",
+              "ToolTip": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\duck-gptService.csproj",
+              "RelativeToolTip": "duck-gptService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-15T16:02:06.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T11:31:40.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Shafeeque\\AI Projects\\duck.gpt\\duck-gptService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-28T11:31:08.49Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "pkyTnSBj89aE5Rnl3qXKVcLIqhKhC5EuRRP63klM0/o=",
+  "Source": "duck-gptService",
+  "BasePath": "_content/duck-gptService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
